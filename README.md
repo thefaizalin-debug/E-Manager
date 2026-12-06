@@ -1,140 +1,121 @@
-# 🤖 E-Manager AI
-### Your Intelligent All-in-One Telegram Assistant
+# E-Manager AI
+
+### One Intelligence. Endless Possibilities.
+
+An intelligent, multifunctional Telegram assistant that brings AI-powered conversations, file understanding, voice-message assistance, reminders, and group-management tools together in one place.
 
 <p align="center">
-  **A smarter way to manage tasks, interact with AI, and get things done — directly through Telegram.**
-</p>
-
-<p align="center">
-  <a href="https://t.me/suprr_manager_bot">Open Telegram Bot</a> •
-  <a href="CHANGELOG.md">Changelog</a> •
-  <a href="docs/Release%20Notes%20%26%20Changelog.pdf">Release Notes (PDF)</a>
+  <a href="https://t.me/suprr_manager_bot">Open E-Manager AI on Telegram</a>
 </p>
 
 ---
 
-## ✨ About E-Manager AI
+## Overview
 
-**E-Manager AI** is a multifunctional Telegram bot designed to make everyday tasks easier through AI-powered assistance, intelligent file processing, reminders, and useful productivity features.
+**E-Manager AI** is a Python-based Telegram bot built to make everyday tasks easier through intelligent assistance and practical Telegram tools.
 
-It brings multiple capabilities together in one convenient Telegram interface, allowing users to interact with AI and access useful tools without switching between different applications.
+The project is actively developed, with features and improvements introduced through versioned updates. This repository contains public project information and documentation; the bot's private source code and operational credentials are not distributed here.
 
-**Project Status:** Active Development  
-**Latest Documented Version:** v1.4.2
+| Project detail | Information |
+|---|---|
+| Project | E-Manager AI |
+| Platform | Telegram |
+| Language | Python |
+| Current version | **v1.7.0** |
+| Hosting | Local |
+| Development status | Active |
+| Bot username | [@suprr_manager_bot](https://t.me/suprr_manager_bot) |
 
----
+## Features
 
-## 🚀 Features
+### AI assistant
+- AI-powered conversations and assistance.
+- Handles requests from multiple users concurrently.
+- Supports analysis of supported files and documents.
+- Provides task-status updates for supported processing tasks.
 
-### 🧠 AI Assistant
-- AI-powered conversations and intelligent responses.
-- Interactive assistance directly through Telegram.
-- Supports document and file analysis.
-- Processing status notifications to keep users informed.
+### File processing and PDFs
+- Upload and analyze supported files through Telegram.
+- Supports file uploads up to **20 MB**.
+- PDF generation is available.
+- Generated PDFs do not include E-Manager AI branding.
 
-### 📂 File Upload & Analysis
-- Upload and analyze supported documents and files.
-- Supports PDF document analysis.
-- **Maximum file upload size: 20 MB.**
-- Processing notifications during file analysis.
+### Voice-message understanding
+- Understands supported Telegram voice messages and uses their content to provide relevant assistance.
 
-### ⏰ Smart Reminder System
-- Create reminders directly through Telegram.
-- Scheduled reminders persist across bot restarts.
-- Previously scheduled reminders remain saved after updates.
-- Pending reminders are delivered at their scheduled time, provided the bot is running.
+### Reminder system
+- Create reminders through Telegram.
+- Reminder data persists across bot restarts.
+- Pending reminders are delivered at their scheduled time while the bot is running.
 
-### 📝 Feature Request System
-- Users can suggest new features for E-Manager AI.
-- Feature requests can be forwarded to the bot owner with user permission.
-- The owner receives request details and relevant conversation context.
-- User feedback helps guide future improvements.
+### Group conversation summaries
+- Use `/summary` in supported groups to summarize recent discussions.
+- Summarizes approximately 100–200 recent group messages.
+- Produces a concise summary of approximately 4–5 bullet points.
 
-### ⚡ Concurrent Request Processing
-- Supports processing requests from multiple users simultaneously.
-- Can process up to **64 users' requests concurrently**.
-- Designed to reduce waiting time during busy periods.
+### Group administration and moderation
+- Group moderation and member-management tools.
+- Warning management, including review and appeal workflow.
+- Abusive-word filtering.
+- Additional moderation improvements are introduced through ongoing development.
 
-### 📄 PDF Generation
-- Generate PDF documents directly through the bot.
-- Generated PDF files do not contain E-Manager AI branding.
+### Welcome and help experience
+- Welcome message for users starting the bot.
+- Separate `/start` and `/help` experiences.
+- Telegram command menu improvements.
 
-### 🎨 AI Image Generation
-- AI image generation was introduced in v1.4.0.
-- Daily generation limit: 4 images per user.
-- **Current status: Temporarily disabled** due to technical issues.
-- Availability will be reconsidered after the issues are resolved.
+### Feature request workflow
+- Users can suggest features that are not currently supported.
+- The bot asks for confirmation before forwarding a request.
+- The owner receives request details, relevant conversation context, and available Telegram user information.
 
-### 💬 Telegram Commands
+### Image generation
+- Introduced in v1.4.0 with a daily limit of four images per user.
+- **Currently temporarily disabled.**
+- PDF generation remains available independently.
+
+## Commands
 
 | Command | Description |
 |---|---|
 | `/start` | Start the bot and view the welcome message |
-| `/help` | View available commands and help information |
+| `/help` | View help information |
+| `/summary` | Summarize recent group conversations |
+
+Command availability may depend on the chat type and the user's permissions.
+
+## Performance
+
+The bot's concurrent request handling was improved in v1.3.0 and is documented as supporting up to **64 simultaneous user requests**.
+
+This is a documented implementation capacity, not a guarantee of uninterrupted service or response time. Actual performance can depend on hosting resources and external service limits.
+
+## Documentation
+
+- [Changelog](CHANGELOG.md) — release history and recorded changes.
+- [Release notes PDF](docs/Release%20Notes%20%26%20Changelog.pdf) — previously published release documentation.
+
+## Development
+
+E-Manager AI is under active development. Features may be improved, temporarily unavailable, or changed as the project evolves.
+
+The current public documentation describes the bot's known capabilities. For the latest availability, try the bot directly on Telegram.
+
+## Privacy and repository scope
+
+This repository is intended for public-facing project documentation. The bot's private source code is not being published.
+
+Never commit bot tokens, API keys, private configuration, database files, or user data to this repository.
+
+## Try E-Manager AI
+
+**[Open @suprr_manager_bot on Telegram](https://t.me/suprr_manager_bot)**
 
 ---
 
-## 📊 Technical Highlights
+<p align="center">
 
-| Specification | Details |
-|---|---|
-| Platform | Telegram |
-| Interface | Telegram Bot |
-| File Upload Limit | 20 MB |
-| Concurrent Processing | Up to 64 users |
-| Reminder Persistence | Supported |
-| PDF Generation | Available |
-| AI Image Generation | Temporarily disabled |
-| Development Status | Active |
+**E-Manager AI**  
+*One Intelligence. Endless Possibilities.*
 
----
-
-## 📌 Latest Update — v1.4.2
-
-**Task Status & Processing Update**
-
-- Added task processing notifications.
-- Improved image analysis status updates.
-- Added PDF analysis notifications.
-- Improved communication during task execution.
-
-For the complete version history, see the [CHANGELOG](CHANGELOG.md).
-
----
-
-## 🗂️ Documentation
-
-Explore the official project documentation:
-
-- [Complete Changelog](CHANGELOG.md)
-- [Official Release Notes (PDF)](docs/Release%20Notes%20%26%20Changelog.pdf)
-
-The changelog documents feature additions, improvements, fixes, and changes across releases.
-
----
-
-## 🔄 Development & Updates
-
-E-Manager AI is continuously evolving.
-
-New features, improvements, and bug fixes are introduced through regular updates.
-
-The GitHub repository serves as the official documentation and version-history reference for the project.
-
----
-
-## 💬 Access E-Manager AI
-
-Ready to try it?
-
-**[Open E-Manager AI on Telegram](https://t.me/suprr_manager_bot)**
-
----
-
-## ❤️ Acknowledgement
-
-Thank you for using E-Manager AI and being part of its journey.
-
-Your feedback and feature suggestions help shape its future.
-
-**E-Manager AI — Making Telegram smarter and simpler.**
+</p>
