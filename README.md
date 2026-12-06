@@ -30,9 +30,10 @@ The project is actively developed, with features and improvements introduced thr
 
 ### AI assistant
 - AI-powered conversations and assistance.
-- Handles requests from multiple users concurrently.
-- Supports analysis of supported files and documents.
-- Provides task-status updates for supported processing tasks.
+- Concurrent handling of multiple user requests.
+- Understanding of supported voice messages.
+- Analysis of supported files, images, and PDFs.
+- Task-status updates during supported processing tasks.
 
 ### File processing and PDFs
 - Upload and analyze supported files through Telegram.
@@ -40,37 +41,23 @@ The project is actively developed, with features and improvements introduced thr
 - PDF generation is available.
 - Generated PDFs do not include E-Manager AI branding.
 
-### Voice-message understanding
-- Understands supported Telegram voice messages and uses their content to provide relevant assistance.
-
 ### Reminder system
-- Create reminders through Telegram.
-- Reminder data persists across bot restarts.
+- Scheduled reminders persist across bot restarts.
 - Pending reminders are delivered at their scheduled time while the bot is running.
 
-### Group conversation summaries
-- Use `/summary` in supported groups to summarize recent discussions.
-- Summarizes approximately 100–200 recent group messages.
-- Produces a concise summary of approximately 4–5 bullet points.
-
-### Group administration and moderation
-- Group moderation and member-management tools.
-- Warning management, including review and appeal workflow.
+### Group tools
+- `/summary` summarizes approximately 100–200 recent group messages into around 4–5 bullet points.
+- Group-management commands and moderation tools.
 - Abusive-word filtering.
-- Additional moderation improvements are introduced through ongoing development.
+- Warning review requests and separate command menus for admins and regular members.
 
-### Welcome and help experience
-- Welcome message for users starting the bot.
-- Separate `/start` and `/help` experiences.
-- Telegram command menu improvements.
-
-### Feature request workflow
+### Feature requests
 - Users can suggest features that are not currently supported.
 - The bot asks for confirmation before forwarding a request.
-- The owner receives request details, relevant conversation context, and available Telegram user information.
+- The owner can receive request details, relevant conversation context, and available Telegram profile information.
 
 ### Image generation
-- Introduced in v1.4.0 with a daily limit of four images per user.
+- Introduced in v1.4.0 with a historical daily limit of four images per user.
 - **Currently temporarily disabled.**
 - PDF generation remains available independently.
 
@@ -82,18 +69,35 @@ The project is actively developed, with features and improvements introduced thr
 | `/help` | View help information |
 | `/summary` | Summarize recent group conversations |
 
-Command availability may depend on the chat type and the user's permissions.
+Command availability may depend on chat type and user permissions. Additional group-management commands are listed in the live Telegram command menu.
 
 ## Performance
 
-The bot's concurrent request handling was improved in v1.3.0 and is documented as supporting up to **64 simultaneous user requests**.
+Concurrent request handling was introduced in v1.3.0. The project history documents capacity of up to **64 simultaneous user requests**.
 
-This is a documented implementation capacity, not a guarantee of uninterrupted service or response time. Actual performance can depend on hosting resources and external service limits.
+This is a documented implementation capacity, not a guarantee of uninterrupted service or response time. Actual performance depends on hosting resources, external services, and current load.
 
 ## Documentation
 
-- [Changelog](CHANGELOG.md) — release history and recorded changes.
-- [Release notes PDF](docs/Release%20Notes%20%26%20Changelog.pdf) — previously published release documentation.
+### Main guides
+- [Feature catalogue](FEATURES.md) — overview of bot capabilities and availability.
+- [Command reference](COMMANDS.md) — confirmed commands and command visibility notes.
+- [Official release notes](docs/RELEASE-NOTES.md) — human-readable release history from v1.0.0 to v1.7.0.
+- [Changelog](CHANGELOG.md) — concise version-by-version changes.
+- [Roadmap](ROADMAP.md) — how future work and suggestions are handled.
+
+### Detailed documentation
+- [About E-Manager AI](docs/ABOUT.md)
+- [AI features](docs/AI-FEATURES.md)
+- [Group management](docs/GROUP-MANAGEMENT.md)
+- [Reminder system](docs/REMINDERS.md)
+- [Feature request system](docs/FEATURE-REQUESTS.md)
+- [Release archive](docs/releases/README.md)
+
+### Project policies
+- [Support](SUPPORT.md)
+- [Contributing to documentation](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
 
 ## Development
 
@@ -103,9 +107,9 @@ The current public documentation describes the bot's known capabilities. For the
 
 ## Privacy and repository scope
 
-This repository is intended for public-facing project documentation. The bot's private source code is not being published.
+This repository is intended for public-facing project information and documentation. The bot's private source code is not being published.
 
-Never commit bot tokens, API keys, private configuration, database files, or user data to this repository.
+Never commit bot tokens, API keys, private configuration, database files, chat exports, or user data to this repository.
 
 ## Try E-Manager AI
 
