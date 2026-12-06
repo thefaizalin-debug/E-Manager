@@ -4,24 +4,30 @@ All notable releases, features, improvements, and fixes for E-Manager AI are doc
 
 The newest release appears first. Release dates are omitted where they have not been verified.
 
-## [v1.7.0] — Group Management Improvements
-
-### Added / Improved
-- Expanded group moderation capabilities.
-- Improved warning management with a review and appeal workflow.
-- Added abusive-word filtering.
-- Continued improvements to group administration.
-
-## [v1.6.0] — Voice Message Understanding
+## [v1.7.0] — Group Management Update
 
 ### Added
-- Added support for understanding supported Telegram voice messages.
-- Users can send voice messages for AI-assisted understanding and relevant responses.
+- Added new commands for managing Telegram groups.
+- Added an abusive-word filtering system to help maintain a cleaner group environment.
+- Added a workflow for users to request an admin review if they believe they received a warning incorrectly.
+
+### Improved
+- Refined the bot's command menu.
+- Fixed missing group-management commands.
+- Added separate command menus for admins and regular users.
+- Improved the overall group-management experience.
+
+## [v1.6.0] — Voice Message Support
+
+### Added
+- Added voice-message understanding.
+- Users can interact with the AI using voice messages instead of typing.
 
 ## [v1.5.1] — Group Summary Bug Fix
 
 ### Fixed
 - Fixed a bug related to generating group chat summaries with `/summary`.
+- Improved the reliability of the `/summary` command.
 
 ## [v1.5.0] — Group Chat Summary
 
@@ -29,14 +35,15 @@ The newest release appears first. Release dates are omitted where they have not 
 - Introduced the `/summary` command for supported group chats.
 - Summarizes approximately 100–200 recent group messages.
 - Produces concise summaries in approximately 4–5 bullet points.
-- Helps members catch up on recent group discussions.
+- Highlights discussed topics, important discussions, and the overall conversation.
 
 ## [v1.4.2] — Task Status & Processing Updates
 
 ### Improved
 - Added task-status messages before supported image and PDF analysis tasks.
+- Added status messages while image analysis is in progress.
+- Added status messages while PDF analysis is in progress.
 - Improved communication while tasks are being processed.
-- Helped users understand when the bot is working on a request.
 
 ## [v1.4.1] — Image Generation Temporarily Disabled
 
@@ -48,7 +55,7 @@ The newest release appears first. Release dates are omitted where they have not 
 
 ### Added
 - Introduced AI image generation.
-- Set a daily limit of 4 generated images per user.
+- Set a daily limit of 4 image generations per user.
 - Added PDF generation.
 - Generated images and PDFs do not include E-Manager AI branding.
 
