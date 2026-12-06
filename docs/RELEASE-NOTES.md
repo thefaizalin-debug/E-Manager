@@ -5,12 +5,8 @@
 
 This document records the released changes in chronological order. Dates are omitted because verified release dates are not available.
 
-## v1.0.0 — Initial Release
-- Initial release of E-Manager AI as a Telegram bot.
-- AI-powered conversation functionality.
-- Welcome experience through `/start`.
-- Initial supported file upload limit was 12 MB.
-- Group administration tools were present in the early project but were not yet fully operational.
+## v1.0.0
+- The source release-notes document lists v1.0.0 but does not include a description for this version.
 
 ## v1.1.0 — Feature Request System
 - Users can request features that are not currently available.
