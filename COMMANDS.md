@@ -1,35 +1,70 @@
 # E-Manager AI — Command Reference
 
-This page documents commands whose names and purpose are confirmed in the project's release history.
+This guide lists the commands and command behaviours currently documented for E-Manager AI. Telegram may display different commands depending on the chat type, the user's role, and the bot's configuration.
 
-## General commands
-
-| Command | Purpose |
-| --- | --- |
-| `/start` | Opens the bot's welcome/start experience. |
-| `/help` | Shows help information about available commands and features. |
-
-## Group command
+## Personal chat
 
 | Command | Purpose |
-| --- | --- |
-| `/summary` | Summarizes approximately 100–200 recent group messages into around 4–5 bullet points. |
+|---|---|
+| `/start` | Start the bot and open its welcome experience. |
+| `/menu` | Open the button menu containing available PDFs and links. |
+| `/remind` | Create a reminder, using a time such as `30m` or `10:00 AM`. |
+| `/reason <code>` | View the reason associated with a warning and submit an appeal if the warning seems incorrect. |
 
-## Group administration
+You can also use the bot without a command for AI conversations, supported image/question analysis, PDF and ZIP/file analysis, link or YouTube summaries, and voice-message understanding.
 
-E-Manager AI includes additional group-management commands. The exact command names and permissions may change, and the complete list is not present in the public release notes.
+## Group commands and interaction
 
-For the current list:
-1. Open the bot's Telegram profile or a group where it is added.
-2. Open the Telegram command menu.
-3. Review the commands available to your account.
+| Command / interaction | Purpose |
+|---|---|
+| `/rules` | View the group's rules. |
+| `/summary` | Summarize recent group messages into approximately 4–5 points. Reply to a message to request a summary focused on that message/context. |
+| `/report` | Report a member's message. Use it as a reply to the message being reported. |
+| Mention the bot | Mention `@suprr_manager_bot` to address the AI in a group. |
+| Reply to the bot | Reply to a bot message to continue the AI interaction. |
 
-The command menu distinguishes administrator commands from regular-member commands. Admin-only actions require the relevant Telegram permissions and bot configuration.
+## Group administrator commands
 
-## Notes
+These commands are intended for group administrators:
 
-- Some commands are available only in private chats or groups.
-- `/summary` is intended for supported group chats.
-- Telegram may show different commands depending on chat type and user permissions.
+| Command | Purpose |
+|---|---|
+| `/ban` | Ban a member from the group. |
+| `/kick` | Remove a member from the group. |
+| `/mute` | Restrict a member from sending messages. |
+| `/unmute` | Remove a member's mute restriction. |
+| `/warn` | Issue a warning to a member. |
+| `/unwarn` | Remove a warning from a member. |
+| `/warns` | View a member's warnings. |
+| `/lock` | Lock group messaging. |
+| `/unlock` | Unlock group messaging. |
+| `/addword` | Add a word to the group's blocked-word list. |
+| `/delword` | Remove a word from the blocked-word list. |
+| `/badwords` | View the blocked-word list. |
 
-If a command does not appear, check the live Telegram menu rather than relying on an outdated list.
+**Warning threshold:** Three strikes trigger an automatic 24-hour mute, as described for the moderation system.
+
+## Owner-only commands
+
+| Command | Purpose |
+|---|---|
+| `/broadcast` | Send a message to the bot's users. |
+
+The owner can also review reports and moderation/action logs.
+
+## Automatic group protections
+
+Depending on the group's configuration, the bot can apply:
+- Welcome messages for new members.
+- Automatic deletion of spam links.
+- Anti-flood protection.
+- Blocked-word filtering.
+- An administrator whitelist.
+
+## Availability notes
+
+- Administrator commands require the bot to have the necessary Telegram administrator rights and the user to have the required role.
+- Owner-only functions are restricted to the bot owner.
+- Some commands may be hidden from users who are not eligible to use them.
+- Telegram's command menu can vary by chat scope and permissions. If a command is not visible, check the bot's current in-chat menu and configuration.
+- The bot's username is `@suprr_manager_bot`.
