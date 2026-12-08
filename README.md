@@ -46,10 +46,10 @@ The project is actively developed, with features and improvements introduced thr
 - Pending reminders are delivered at their scheduled time while the bot is running.
 
 ### Group tools
-- `/summary` summarizes approximately 100–200 recent group messages into around 4–5 bullet points.
-- Group-management commands and moderation tools.
-- Abusive-word filtering.
-- Warning review requests and separate command menus for admins and regular members.
+- Group summaries through `/summary`.
+- Member moderation, warning management, and warning appeals.
+- Group locking, blocked-word management, and automated protections.
+- Welcome messages, anti-spam link deletion, anti-flood protection, and administrator whitelist.
 
 ### Feature requests
 - Users can suggest features that are not currently supported.
@@ -63,13 +63,16 @@ The project is actively developed, with features and improvements introduced thr
 
 ## Commands
 
-| Command | Description |
-|---|---|
-| `/start` | Start the bot and view the welcome message |
-| `/help` | View help information |
-| `/summary` | Summarize recent group conversations |
+Commands are separated by chat type and permissions:
 
-Command availability may depend on chat type and user permissions. Additional group-management commands are listed in the live Telegram command menu.
+- **Personal chat:** `/start`, `/menu`, `/remind`, `/reason`.
+- **Groups:** `/rules`, `/summary`, `/report`; members can also mention or reply to `@suprr_manager_bot` for AI interaction.
+- **Group administrators:** `/ban`, `/kick`, `/mute`, `/unmute`, `/warn`, `/unwarn`, `/warns`, `/lock`, `/unlock`, `/addword`, `/delword`, `/badwords`.
+- **Bot owner:** `/broadcast`, plus access to reports and action logs.
+
+Three warning strikes trigger an automatic 24-hour mute. Admin and owner commands require the appropriate role, bot permissions, and configuration. Telegram may show different commands according to chat scope and user permissions.
+
+See the complete [Command Reference](COMMANDS.md) for descriptions and usage details.
 
 ## Performance
 
@@ -81,7 +84,7 @@ This is a documented implementation capacity, not a guarantee of uninterrupted s
 
 ### Main guides
 - [Feature catalogue](FEATURES.md) — overview of bot capabilities and availability.
-- [Command reference](COMMANDS.md) — confirmed commands and command visibility notes.
+- [Command reference](COMMANDS.md) — commands grouped by chat type and permissions.
 - [Official release notes](docs/RELEASE-NOTES.md) — human-readable release history from v1.0.0 to v1.7.0.
 - [Changelog](CHANGELOG.md) — concise version-by-version changes.
 - [Roadmap](ROADMAP.md) — how future work and suggestions are handled.
