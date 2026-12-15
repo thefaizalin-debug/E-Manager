@@ -1,14 +1,32 @@
 # E-Manager AI — Changelog
 
-All notable releases, features, improvements, and fixes for E-Manager AI are documented here.
+All recorded releases, features, improvements, and fixes are documented here. The newest release appears first. Release dates are omitted where they have not been verified.
 
-The newest release appears first. Release dates are omitted where they have not been verified.
+## [v1.9.0] — Group Voice & Refinement Update
+
+### Added
+- Added voice-message understanding in group chats.
+
+### Improved
+- Redesigned the group `/help` message with a shorter, clearer, more polished layout.
+- Redesigned the `/start` welcome message with a simple, polished layout.
+- Fixed the private-chat `/help` command information.
+
+### Fixed
+- Fixed an issue affecting long messages.
+- Fixed the YouTube video summarizer bug.
+
+## [v1.8.0] — Video Understanding
+
+### Added
+- Added video-file understanding.
+- The bot can analyze a video, understand its context, and summarize its contents.
 
 ## [v1.7.0] — Group Management Update
 
 ### Added
 - Added new commands for managing Telegram groups.
-- Added an abusive-word filtering system to help maintain a cleaner group environment.
+- Added an abusive-word filtering system.
 - Added a workflow for users to request an admin review if they believe they received a warning incorrectly.
 
 ### Improved
@@ -20,7 +38,7 @@ The newest release appears first. Release dates are omitted where they have not 
 ## [v1.6.0] — Voice Message Support
 
 ### Added
-- Added voice-message understanding.
+- Added voice-message understanding in private chats.
 - Users can interact with the AI using voice messages instead of typing.
 
 ## [v1.5.1] — Group Summary Bug Fix
@@ -35,15 +53,12 @@ The newest release appears first. Release dates are omitted where they have not 
 - Introduced the `/summary` command for supported group chats.
 - Summarizes approximately 100–200 recent group messages.
 - Produces concise summaries in approximately 4–5 bullet points.
-- Highlights discussed topics, important discussions, and the overall conversation.
 
 ## [v1.4.2] — Task Status & Processing Updates
 
 ### Improved
 - Added task-status messages before supported image and PDF analysis tasks.
-- Added status messages while image analysis is in progress.
-- Added status messages while PDF analysis is in progress.
-- Improved communication while tasks are being processed.
+- Improved communication while supported tasks are being processed.
 
 ## [v1.4.1] — Image Generation Temporarily Disabled
 
@@ -54,14 +69,13 @@ The newest release appears first. Release dates are omitted where they have not 
 ## [v1.4.0] — Image & PDF Generation
 
 ### Added
-- Introduced AI image generation.
-- Set a daily limit of 4 image generations per user.
+- Introduced AI image generation with a daily limit of 4 images per user.
 - Added PDF generation.
 - Generated images and PDFs do not include E-Manager AI branding.
 
 ## [v1.3.2] — Command Response Improvements
 
-### Fixed / Improved
+### Fixed
 - Fixed the `/start` command response.
 - Fixed the `/help` command response.
 - Separated the welcome message from help information.
@@ -96,7 +110,6 @@ The newest release appears first. Release dates are omitted where they have not 
 
 ### Changed
 - Removed irrelevant gender-changing commands.
-- Removed commands without meaningful functionality.
 - Cleaned up the command system.
 
 ## [v1.1.1] — Welcome Message Redesign
@@ -123,6 +136,13 @@ The newest release appears first. Release dates are omitted where they have not 
 
 ---
 
-*Release dates are not listed because verified dates are not available in the release history.*
+## Development status
+
+**Latest version: v1.9.0**  
+**Status: Development stopped / on hold.**
+
+No later release is recorded. The project is not marked as permanently discontinued. Development and versioning will resume only if a future update is confirmed.
+
+*Release dates are omitted because verified dates are not available.*
 
 **E-Manager AI — One Intelligence. Endless Possibilities.**
