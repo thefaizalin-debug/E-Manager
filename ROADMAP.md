@@ -1,29 +1,36 @@
-# E-Manager AI — Roadmap
+# E-Manager AI — Development Status
 
-This page explains how future development is communicated. It is not a promise that any unannounced feature will be delivered.
+This page records the project's current development status. It is not a promise of future releases.
 
-## Current baseline
+## Current status
 
-The latest documented release is **v1.7.0**. It includes voice-message understanding, group chat summaries, reminder persistence, PDF generation, and expanded group-management tools. Image generation is temporarily disabled.
+**Development: Stopped / on hold**  
+**Latest version: v1.9.0**
 
-## Future development
+Development of E-Manager AI is currently stopped. No new features, fixes, or release dates are planned at this time.
 
-No dated public release schedule or confirmed next-version feature list is currently available.
+This status does not mean the project has been permanently discontinued. If development resumes, this page and the release history will be updated.
 
-Potential improvements are evaluated through:
-- User feedback and confirmed feature requests.
-- Reliability and bug reports.
-- Privacy and security considerations.
-- Hosting capacity and external API availability.
+## Latest completed release
 
-## Suggest a feature
+The latest documented release is **v1.9.0**. It includes:
+- Voice-message understanding in group chats.
+- Fixes for long-message handling and the YouTube video summarizer.
+- A redesigned, concise group `/help` message.
+- A simple, polished `/start` welcome message.
+- Corrected private-chat `/help` information.
 
-Use the feature-request workflow in E-Manager AI. The bot asks for confirmation before forwarding a request to the owner.
+Earlier releases added video understanding, voice-message understanding in private chats, group summaries, reminder persistence, PDF generation, and group-management tools.
 
 ## Release policy
 
+When development resumes:
 - Bug fixes and small corrections are generally PATCH releases.
 - Backward-compatible features are generally MINOR releases.
 - Breaking or major changes may require a MAJOR release.
 
-Version numbers and release details are updated when a change is actually shipped, not when it is merely proposed.
+Version numbers and release details are updated only when a change is actually shipped, not when it is merely proposed.
+
+---
+
+**E-Manager AI — One Intelligence. Endless Possibilities.**
