@@ -2,7 +2,7 @@
 
 ### One Intelligence. Endless Possibilities.
 
-An intelligent, multifunctional Telegram assistant that brings AI-powered conversations, file understanding, voice-message assistance, reminders, and group-management tools together in one place.
+An intelligent, multifunctional Telegram assistant combining AI conversations, file and media understanding, reminders, and group-management tools.
 
 <p align="center">
   <a href="https://t.me/suprr_manager_bot">Open E-Manager AI on Telegram</a>
@@ -10,46 +10,52 @@ An intelligent, multifunctional Telegram assistant that brings AI-powered conver
 
 ---
 
-## Overview
+## Project overview
 
-**E-Manager AI** is a Python-based Telegram bot built to make everyday tasks easier through intelligent assistance and practical Telegram tools.
+**E-Manager AI** is a Python-based Telegram bot designed to make everyday tasks easier through AI assistance and practical Telegram tools.
 
-The project is actively developed, with features and improvements introduced through versioned updates. This repository contains public project information and documentation; the bot's private source code and operational credentials are not distributed here.
+This repository contains public-facing project information and documentation only. The bot's private source code, credentials, and deployment configuration are not published here.
 
 | Project detail | Information |
 |---|---|
 | Project | E-Manager AI |
 | Platform | Telegram |
 | Language | Python |
-| Current version | **v1.7.0** |
+| Latest version | **v1.9.0** |
+| Development status | **Stopped / on hold** |
 | Hosting | Local |
-| Development status | Active |
 | Bot username | [@suprr_manager_bot](https://t.me/suprr_manager_bot) |
+
+Development is currently on hold. This does not mean the project has been permanently discontinued. No further release is planned unless development resumes.
 
 ## Features
 
-### AI assistant
-- AI-powered conversations and assistance.
-- Concurrent handling of multiple user requests.
-- Understanding of supported voice messages.
-- Analysis of supported files, images, and PDFs.
-- Task-status updates during supported processing tasks.
+### AI assistant and media understanding
+- AI-powered text conversations.
+- Voice-message understanding in private chats and group chats.
+- Video-file understanding: analyzes a video, understands its context, and summarizes its content.
+- Supported image, PDF, and file analysis.
+- YouTube video summarization.
+- Task-status messages for supported processing tasks.
+- Improved handling of long messages.
 
-### File processing and PDFs
-- Upload and analyze supported files through Telegram.
-- Supports file uploads up to **20 MB**.
+### File handling
+- Supported Telegram file uploads up to **20 MB**, subject to Telegram and runtime constraints.
 - PDF generation is available.
 - Generated PDFs do not include E-Manager AI branding.
 
-### Reminder system
+### Reminders
 - Scheduled reminders persist across bot restarts.
 - Pending reminders are delivered at their scheduled time while the bot is running.
 
 ### Group tools
-- Group summaries through `/summary`.
-- Member moderation, warning management, and warning appeals.
-- Group locking, blocked-word management, and automated protections.
-- Welcome messages, anti-spam link deletion, anti-flood protection, and administrator whitelist.
+- Group conversation summaries through `/summary`.
+- Voice-message understanding in group chats.
+- Group-management commands for administrators.
+- Abusive-word filtering.
+- Warning review requests so users can ask admins to review a warning they believe was issued incorrectly.
+- Separate command menus for administrators and regular members.
+- Refined group `/help` guidance.
 
 ### Feature requests
 - Users can suggest features that are not currently supported.
@@ -63,50 +69,36 @@ The project is actively developed, with features and improvements introduced thr
 
 ## Commands
 
-Commands are separated by chat type and permissions:
+The bot provides separate help and command experiences for private chats and groups. Group administrators receive a separate command set from regular members.
 
-- **Personal chat:** `/start`, `/menu`, `/remind`, `/reason`.
-- **Groups:** `/rules`, `/summary`, `/report`; members can also mention or reply to `@suprr_manager_bot` for AI interaction.
-- **Group administrators:** `/ban`, `/kick`, `/mute`, `/unmute`, `/warn`, `/unwarn`, `/warns`, `/lock`, `/unlock`, `/addword`, `/delword`, `/badwords`.
-- **Bot owner:** `/broadcast`, plus access to reports and action logs.
+- `/start` — opens the welcome message.
+- `/help` — shows help information appropriate to the chat context.
+- `/menu` — opens the bot's button menu.
+- `/remind` — reminder workflow.
+- `/reason` — warning-related reason/review workflow.
+- `/rules` — displays group rules.
+- `/summary` — summarizes recent group discussion.
+- `/report` — report workflow.
 
-Three warning strikes trigger an automatic 24-hour mute. Admin and owner commands require the appropriate role, bot permissions, and configuration. Telegram may show different commands according to chat scope and user permissions.
-
-See the complete [Command Reference](COMMANDS.md) for descriptions and usage details.
+For administrator-only commands, consult the live Telegram menu because command visibility depends on the user's role and group configuration. See [Command Reference](COMMANDS.md).
 
 ## Performance
 
-Concurrent request handling was introduced in v1.3.0. The project history documents capacity of up to **64 simultaneous user requests**.
-
-This is a documented implementation capacity, not a guarantee of uninterrupted service or response time. Actual performance depends on hosting resources, external services, and current load.
+Concurrent request handling was introduced in v1.3.0. The project history documents capacity of up to **64 simultaneous user requests**. This is a documented implementation capacity, not a guarantee of uninterrupted service or response time.
 
 ## Documentation
 
-### Main guides
-- [Feature catalogue](FEATURES.md) — overview of bot capabilities and availability.
-- [Command reference](COMMANDS.md) — commands grouped by chat type and permissions.
-- [Official release notes](docs/RELEASE-NOTES.md) — human-readable release history from v1.0.0 to v1.7.0.
-- [Changelog](CHANGELOG.md) — concise version-by-version changes.
-- [Roadmap](ROADMAP.md) — how future work and suggestions are handled.
-
-### Detailed documentation
+- [Feature catalogue](FEATURES.md)
+- [Command reference](COMMANDS.md)
+- [Official release notes](docs/RELEASE-NOTES.md)
+- [Changelog](CHANGELOG.md)
+- [Roadmap and development status](ROADMAP.md)
 - [About E-Manager AI](docs/ABOUT.md)
 - [AI features](docs/AI-FEATURES.md)
 - [Group management](docs/GROUP-MANAGEMENT.md)
 - [Reminder system](docs/REMINDERS.md)
 - [Feature request system](docs/FEATURE-REQUESTS.md)
 - [Release archive](docs/releases/README.md)
-
-### Project policies
-- [Support](SUPPORT.md)
-- [Contributing to documentation](CONTRIBUTING.md)
-- [Security policy](SECURITY.md)
-
-## Development
-
-E-Manager AI is under active development. Features may be improved, temporarily unavailable, or changed as the project evolves.
-
-The current public documentation describes the bot's known capabilities. For the latest availability, try the bot directly on Telegram.
 
 ## Privacy and repository scope
 
